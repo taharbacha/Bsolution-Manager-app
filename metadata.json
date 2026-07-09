@@ -1,0 +1,6 @@
+{
+  "name": "Bsolution Manager",
+  "description": "Content and Job management for Bsolution",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
